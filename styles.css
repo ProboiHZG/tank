@@ -1,0 +1,113 @@
+:root {
+  color-scheme: dark;
+  font-family: Consolas, "Courier New", monospace;
+  background: #171712;
+  color: #f6ecd3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(135deg, #202015 0%, #102320 58%, #161412 100%);
+  background-size: 28px 28px, 28px 28px, auto;
+}
+
+.game-shell {
+  width: min(1180px, calc(100vw - 24px));
+  display: grid;
+  grid-template-columns: minmax(0, 960px) 220px;
+  gap: 16px;
+  align-items: stretch;
+}
+
+canvas {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  display: block;
+  border: 3px solid #77633b;
+  background: #111;
+  image-rendering: pixelated;
+  box-shadow: 0 20px 54px rgba(0, 0, 0, 0.42);
+}
+
+.panel {
+  border: 3px solid #77633b;
+  background: rgba(20, 23, 18, 0.9);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+h1 {
+  margin: 0 0 8px;
+  color: #ffd16e;
+  font-size: 24px;
+  line-height: 1.1;
+}
+
+p {
+  margin: 0;
+  color: #d7ccb2;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.stats,
+.controls {
+  display: grid;
+  gap: 10px;
+  font-weight: 800;
+}
+
+.stats span {
+  padding: 8px;
+  background: #282718;
+  color: #f6ecd3;
+  border-left: 4px solid #8fd16a;
+}
+
+.controls {
+  color: #c9d6bc;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+button {
+  margin-top: auto;
+  border: 2px solid #ffd16e;
+  background: #332818;
+  color: #ffd16e;
+  padding: 12px 10px;
+  font: 800 14px Consolas, "Courier New", monospace;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #45341d;
+}
+
+@media (max-width: 900px) {
+  body {
+    place-items: start center;
+    padding: 12px 0;
+  }
+
+  .game-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    min-height: 0;
+  }
+}

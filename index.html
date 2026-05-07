@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pixel Tank Battle</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <canvas id="game" width="960" height="640" aria-label="HTML tank battle game"></canvas>
+      <section class="panel">
+        <div>
+          <h1>Pixel Tank Battle</h1>
+          <p>守住基地，摧毁敌方坦克。</p>
+        </div>
+        <div class="stats">
+          <span id="lives">LIVES 3</span>
+          <span id="score">SCORE 0</span>
+          <span id="wave">WAVE 1</span>
+        </div>
+        <div class="controls">
+          <span>WASD / 方向键移动</span>
+          <span>空格 / J 发射</span>
+          <span>P 暂停</span>
+        </div>
+        <button id="restart" type="button">重新开始</button>
+      </section>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
